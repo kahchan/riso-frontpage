@@ -1,0 +1,31 @@
+:root {
+  --pink: #FF48B0;
+  --blue: #4169E1;
+  --black: #1A1A18;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: #1E1A12;
+  transition: background-color 0.4s ease;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #1E1A12;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.4s ease;
+}
+
+html.light,
+body.light {
+  background-color: #EAD9B8;
+}
